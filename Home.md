@@ -54,6 +54,7 @@ Welcome to the jssc wiki!
 ### 2021 年
 #### 統計数理
 
+- [統計検定1級統計数理2021解答 \#数学 \- Qiita](https://qiita.com/ss8/items/19ccdfa0117fddcc80be)
 - [【速報】統計検定1級（統計数理）を振り返る（2021年11月21日実施分） \| 数学・統計教室の和から株式会社](https://wakara.co.jp/mathlog/20211201)
 
 |問| リンク集 |
